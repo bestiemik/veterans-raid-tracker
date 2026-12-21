@@ -49,6 +49,7 @@ function agg(name,raids){
  const combat=['manapot','rune','healpot','hs','ragepot','dpspot','stoneshield','tea'].reduce((s,k)=>s+(P.cons[k]||0),0);
  const perPull=P.pulls?combat/P.pulls:0;chk.potions=perPull>=0.4?'y':perPull>0?'p':'n';
  const bad=(P.early+P.kd)/P.raids;chk.deaths=bad<=1?'y':bad<=3?'p':'n';
+ P.tk=tk;P.fr={};for(const g of Object.keys(G))P.fr[g]=frac(g);P.weapon=w?w[1]:null;P.combat=combat;
  P.chk=chk;P.missElix=miss;P.noEnch=noE;P.perPull=perPull;P.explo=P.cons.explosive||0;
  P.score=P.role==='healer'?avg(P.hps):avg(P.parse);P.active=avg(P.act);
  const topK=Object.entries(P.killers).sort((a,b)=>b[1]-a[1])[0];P.topKiller=topK;
