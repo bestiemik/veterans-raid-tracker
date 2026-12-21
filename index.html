@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hall of Progress · Raid tracker</title>
+<meta name="theme-color" content="#0c0a08">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1797884853">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="sigil" aria-hidden="true">&#9670;</span><div><h1>Hall of Progress</h1><p class="sub" id="scopeLabel"></p></div></div>
+  <div class="filters">
+    <label><span>Week</span><select id="fWeek"></select></label>
+    <label><span>Raid night</span><select id="fNight"></select></label>
+    <label><span>Role</span><select id="fRole"><option value="">All roles</option><option value="dps">DPS</option><option value="healer">Healers</option><option value="tank">Tanks</option></select></label>
+  </div>
+</header>
+<nav class="tabs" id="tabs">
+  <a data-v="overview">Overview</a><a data-v="raiders">Raiders</a><a data-v="bosses">Bosses</a><a data-v="prep">Preparation</a><a data-v="about">How it works</a>
+</nav>
+<main id="main"></main>
+<footer class="foot">Data from Warcraft Logs. Updated after each raid week.</footer>
+<script src="data.js?v=1797884853"></script>
+<script>const RAIDS=(window.RAIDS||[]).slice();</script>
+<script src="engine.js?v=1797884853"></script>
+<script src="app.js?v=1797884853"></script>
+</body></html>
